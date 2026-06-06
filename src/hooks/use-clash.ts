@@ -4,6 +4,7 @@ import { getVersion } from 'tauri-plugin-mihomo-api'
 
 import {
   getClashInfo,
+  getDefaultClashConfig,
   getRuntimeConfig,
   patchClashConfig,
 } from '@/services/cmds'
@@ -131,4 +132,13 @@ export const useClashInfo = () => {
     patchInfo,
     invalidateClashConfig,
   }
+}
+
+export const useDefaultClashConfig = () => {
+  const { data: defaultClashConfig } = useQuery({
+    queryKey: ['getDefaultClashConfig'],
+    queryFn: getDefaultClashConfig,
+  })
+
+  return defaultClashConfig
 }

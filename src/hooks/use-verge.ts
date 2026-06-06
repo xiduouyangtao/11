@@ -1,7 +1,11 @@
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useCallback } from 'react'
 
-import { getVergeConfig, patchVergeConfig } from '@/services/cmds'
+import {
+  getDefaultVergeConfig,
+  getVergeConfig,
+  patchVergeConfig,
+} from '@/services/cmds'
 import { getPreloadConfig, setPreloadConfig } from '@/services/preload'
 
 export const useVerge = () => {
@@ -52,4 +56,13 @@ export const useVerge = () => {
     mutateVerge,
     patchVerge,
   }
+}
+
+export const useDefaultVergeConfig = () => {
+  const { data: defaultVergeConfig } = useQuery({
+    queryKey: ['getDefaultVergeConfig'],
+    queryFn: getDefaultVergeConfig,
+  })
+
+  return defaultVergeConfig
 }
