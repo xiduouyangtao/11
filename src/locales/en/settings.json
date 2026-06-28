@@ -11,7 +11,7 @@
     "system": {
       "title": "System Setting",
       "toggles": {
-        "tunMode": "Tun Mode",
+        "tunMode": "TUN Mode",
         "systemProxy": "System Proxy"
       },
       "tooltips": {
@@ -31,8 +31,8 @@
     "proxyControl": {
       "tooltips": {
         "systemProxy": "Enable to modify the operating system's proxy settings. If enabling fails, modify the operating system's proxy settings manually",
-        "tunMode": "Tun (Virtual NIC) mode: Captures all system traffic, when enabled, there is no need to enable system proxy.",
-        "tunUnavailable": "TUN requires Service Mode or Admin Mode"
+        "tunMode": "TUN Mode captures all system traffic, so System Proxy is not required when enabled.",
+        "tunUnavailable": "TUN Mode requires Service Mode or Admin Mode"
       },
       "actions": {
         "installService": "Install Service",
@@ -40,7 +40,7 @@
       },
       "fields": {
         "systemProxy": "System Proxy",
-        "tunMode": "Tun Mode"
+        "tunMode": "TUN Mode"
       }
     },
     "externalController": {
@@ -238,7 +238,7 @@
           "showOutboundModesInline": "Show Outbound Modes Inline",
           "commonTrayIcon": "Common Tray Icon",
           "systemProxyTrayIcon": "System Proxy Tray Icon",
-          "tunTrayIcon": "Tun Tray Icon",
+          "tunTrayIcon": "TUN Mode Tray Icon",
           "enableTrayIcon": "Enable Tray Icon",
           "enableTraySpeed": "Enable Tray Speed",
           "pauseRenderTrafficStatsOnBlur": "Pause rendering traffic statistics when blurred"
@@ -465,9 +465,9 @@
       }
     },
     "tun": {
-      "title": "Tun Mode",
+      "title": "TUN Mode Settings",
       "fields": {
-        "stack": "Tun Stack",
+        "stack": "TUN Stack",
         "device": "Device Name",
         "autoRoute": "Auto Route",
         "routeExcludeAddress": "Route Exclude Address",
@@ -603,7 +603,7 @@
         "global": "Global Mode",
         "openOrCloseDashboard": "Open/Close Dashboard",
         "toggleSystemProxy": "Enable/Disable System Proxy",
-        "toggleTunMode": "Enable/Disable Tun Mode",
+        "toggleTunMode": "Enable/Disable TUN Mode",
         "entryLightweightMode": "Entry Lightweight Mode",
         "direct": "Direct Mode",
         "reactivateProfiles": "Reactivate Profiles"
