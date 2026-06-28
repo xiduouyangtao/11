@@ -3,6 +3,7 @@ import { useLockFn } from 'ahooks'
 import { getVersion } from 'tauri-plugin-mihomo-api'
 
 import {
+  getDefaultClashConfig,
   getClashInfo,
   getClashMode,
   getRuntimeConfig,
