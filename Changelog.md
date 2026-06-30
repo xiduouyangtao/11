@@ -29,5 +29,6 @@
 - 更健壮的 service 生命周期管理
 - 更健壮的 Mihomo API 通信机制
 - 关闭 autofill 弹出窗口
+- 支持在前置规则与后置规则之间直接切换规则位置
 
 </details>
